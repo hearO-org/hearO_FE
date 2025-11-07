@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="감도 조절"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/gray_dark" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/sliderSensitivity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:value="50"
+        android:valueFrom="0"
+        android:valueTo="100"
+        app:trackColorActive="@color/hearo_purple"
+        app:thumbTint="@color/hearo_purple" />
+</LinearLayout>

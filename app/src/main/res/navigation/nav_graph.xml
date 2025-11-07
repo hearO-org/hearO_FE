@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <!-- 🏠 홈 -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.hearo.HomeFragment"
+        android:label="홈" />
+
+    <!-- 📚 수어 사전 -->
+    <fragment
+        android:id="@+id/nav_dictionary"
+        android:name="com.example.hearo.DictionaryFragment"
+        android:label="수어 사전">
+
+        <!-- ✅ 상세 화면으로 이동 액션 -->
+        <action
+            android:id="@+id/action_dictionaryFragment_to_dictionaryDetailFragment"
+            app:destination="@id/nav_dictionary_detail" />
+    </fragment>
+
+    <!-- 📝 단어 상세 -->
+    <fragment
+        android:id="@+id/nav_dictionary_detail"
+        android:name="com.example.hearo.DictionaryDetailFragment"
+        android:label="단어 상세보기" />
+
+    <fragment
+        android:id="@+id/infoFragment"
+        android:name="com.example.hearo.InfoFragment"
+        android:label="정보"
+        tools:layout="@layout/fragment_info">
+        <action
+            android:id="@+id/action_infoFragment_to_infoDetailFragment"
+            app:destination="@id/infoDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/infoDetailFragment"
+        android:name="com.example.hearo.InfoDetailFragment"
+        android:label="정보 상세"
+        tools:layout="@layout/fragment_info_detail" />
+</navigation>

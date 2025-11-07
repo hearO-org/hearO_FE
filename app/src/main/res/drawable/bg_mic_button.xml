@@ -1,0 +1,12 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/hearo_purple_dark">
+    <item>
+        <shape android:shape="oval">
+            <size android:width="120dp" android:height="120dp"/>
+            <solid android:color="@color/hearo_purple"/>
+            <corners android:radius="60dp"/>
+            <padding android:left="8dp" android:top="8dp"
+                android:right="8dp" android:bottom="8dp"/>
+        </shape>
+    </item>
+</ripple>

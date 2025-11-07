@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ✅ 최신 Material3 기반 테마 -->
+    <style name="Theme.HearO" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/hearo_purple</item>
+        <item name="colorSecondary">@color/dark_green</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:statusBarColor">@color/hearo_purple</item>
+
+        <!-- 💡 필요하면 추가 가능 -->
+        <item name="android:navigationBarColor">@color/hearo_purple</item>
+    </style>
+
+</resources>

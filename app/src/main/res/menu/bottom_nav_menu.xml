@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home"       android:icon="@drawable/sound"      android:title="소리인식"/>
+    <item android:id="@+id/nav_dictionary" android:icon="@drawable/dictionary"       android:title="수어사전"/>
+    <item android:id="@+id/infoFragment"       android:icon="@drawable/dictionary"       android:title="맞춤정보"/>
+    <item android:id="@+id/nav_community"  android:icon="@drawable/ic_fire"  android:title="커뮤니티"/>
+    <item android:id="@+id/nav_profile"    android:icon="@drawable/community"    android:title="프로필"/>
+</menu>
