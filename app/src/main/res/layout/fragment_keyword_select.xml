@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="관심 키워드를 눌러주세요!"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- 실제 앱에서는 RecyclerView나 Flow 사용해도 됨 -->
+    <Button
+        android:id="@+id/btnKeywordSample"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:text="유저권"
+        android:background="@drawable/bg_mic_button" />
+
+    <Button
+        android:id="@+id/btnDone"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="40dp"
+        android:text="완료"/>
+</LinearLayout>

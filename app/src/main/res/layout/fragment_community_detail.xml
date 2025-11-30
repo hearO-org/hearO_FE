@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hearo_bg"
+    tools:context=".CommunityDetailFragment">
+
+    <!-- 🔵 헤더 (그대로 사용) -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="@drawable/bg_header_gradient">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:padding="6dp"
+            app:srcCompat="@drawable/ic_mic"
+            android:layout_marginStart="1dp"
+            android:layout_marginTop="-10dp"
+            app:tint="@android:color/white"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginTop="-10dp"
+            android:layout_marginStart="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="hearO"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:textSize="25sp"/>
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            app:srcCompat="@drawable/ic_play"
+            app:tint="@android:color/white"/>
+    </LinearLayout>
+
+
+    <!-- 🔥 헤더 바로 아래: 뒤로가기 + 공유 + 메뉴 버튼 -->
+    <LinearLayout
+        android:id="@+id/top_action_bar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:layout_marginTop="96dp">
+
+        <!-- ← 뒤로가기 -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            app:srcCompat="@drawable/ic_left_arrow"
+            app:tint="@color/gray_dark" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"/>
+
+        <!-- 공유 버튼 -->
+        <ImageView
+            android:id="@+id/btnShare"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            app:srcCompat="@drawable/ic_share"
+            android:layout_marginEnd="14dp"
+            app:tint="@color/gray_dark"/>
+
+        <!-- 메뉴 버튼 -->
+        <ImageView
+            android:id="@+id/btnMore"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            app:srcCompat="@drawable/ic_more"
+            app:tint="@color/gray_dark"/>
+    </LinearLayout>
+
+
+
+    <!-- 📩 본문 전체 스크롤 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="140dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="30dp">
+
+
+            <!-- 🟣 상세 게시글 카드 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:padding="20dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="1dp"
+                app:cardBackgroundColor="@android:color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- 프로필 + 작성자 + 시간 + 조회수 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <!-- 프로필 -->
+                        <TextView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:gravity="center"
+                            android:text="들"
+                            android:textSize="15sp"
+                            android:textStyle="bold"
+                            android:textColor="@android:color/white"
+                            android:background="@drawable/bg_profile_circle" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginStart="10dp">
+
+                            <TextView
+                                android:text="듣는사람"
+                                android:textStyle="bold"
+                                android:textSize="14sp"
+                                android:textColor="@color/gray_dark"/>
+
+                            <LinearLayout
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:text="2시간 전"
+                                    android:textSize="12sp"
+                                    android:layout_marginEnd="6dp"
+                                    android:textColor="@color/gray"/>
+
+                                <TextView
+                                    android:text="·"
+                                    android:textSize="12sp"
+                                    android:layout_marginEnd="6dp"
+                                    android:textColor="@color/gray"/>
+
+                                <TextView
+                                    android:text="조회 127"
+                                    android:textSize="12sp"
+                                    android:textColor="@color/gray"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                    <!-- 제목 -->
+                    <TextView
+                        android:text="새로운 보청기 추천 부탁드려요"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/gray_dark"
+                        android:layout_marginTop="18dp"/>
+
+                    <!-- 본문 -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="14sp"
+                        android:lineSpacingExtra="4dp"
+                        android:textColor="@color/gray_dark"
+                        android:text="안녕하세요! 최근에 보청기 교체를 고려하고 있는데..." />
+
+
+                    <!-- 태그 -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="18dp">
+
+                        <TextView
+                            android:text="#보청기"
+                            android:textSize="12sp"
+                            android:padding="8dp"
+                            android:background="@drawable/bg_tag"
+                            android:textColor="@color/gray_dark"
+                            android:layout_marginRight="6dp"/>
+
+                        <TextView
+                            android:text="#추천"
+                            android:textSize="12sp"
+                            android:padding="8dp"
+                            android:background="@drawable/bg_tag"
+                            android:textColor="@color/gray_dark"
+                            android:layout_marginRight="6dp"/>
+
+                        <TextView
+                            android:text="#부모가이드"
+                            android:textSize="12sp"
+                            android:padding="8dp"
+                            android:background="@drawable/bg_tag"
+                            android:textColor="@color/gray_dark"/>
+                    </LinearLayout>
+
+
+                    <!-- 좋아요 / 댓글 / 공유 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="20dp">
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            app:srcCompat="@drawable/ic_like"
+                            android:tint="@color/gray_light"/>
+
+                        <TextView
+                            android:text="8"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray"
+                            android:layout_marginStart="6dp"/>
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:layout_marginStart="18dp"
+                            app:srcCompat="@drawable/ic_comment"
+                            android:tint="@color/gray_light"/>
+
+                        <TextView
+                            android:text="12"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray"
+                            android:layout_marginStart="6dp"/>
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1"/>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            app:srcCompat="@drawable/ic_share"
+                            android:tint="@color/gray_light"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+
+            <!-- 댓글 구역 -->
+            <TextView
+                android:text="댓글 12개"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:textColor="@color/gray_dark"
+                android:layout_marginTop="20dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerReply"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:listitem="@layout/item_comment"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

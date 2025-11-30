@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/hearo_purple"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- 로고 -->
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        app:srcCompat="@drawable/ic_car"
+        android:contentDescription="hearO 로고"
+        android:layout_marginBottom="80dp" />
+
+    <!-- 카카오 로그인 버튼 -->
+    <ImageButton
+        android:id="@+id/btnKakaoLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/btn_kakao"
+        android:contentDescription="카카오 로그인"
+        android:scaleType="fitXY"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 이메일 로그인 문구 -->
+    <TextView
+        android:id="@+id/tvGoSignup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="계정이 없으신가요? 회원가입"
+        android:textColor="@color/black"
+        android:textSize="16sp" />
+
+</LinearLayout>

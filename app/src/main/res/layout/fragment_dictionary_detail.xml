@@ -240,10 +240,8 @@
             </com.google.android.material.card.MaterialCardView>
 
             <include layout="@layout/card_sign_video" />
-            <include layout="@layout/card_example" />
-            <include layout="@layout/card_learning_tip" />
-            <include layout="@layout/card_warning" />
-            <include layout="@layout/card_related_words" />
+            <include layout="@layout/card_image" />
+            <include layout="@layout/card_dictionary" />
 
         </LinearLayout>
     </LinearLayout>
